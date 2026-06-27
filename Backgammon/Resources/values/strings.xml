@@ -1,0 +1,113 @@
+<resources>
+	<string name="app_name">Backgammon</string>
+	<string name="action_settings">Settings</string>
+	<string name="dice_image_description">Dice Image</string>
+	<string name="dice_button_content_description">Clickable Dice Animation</string>
+	<string name="user_pip">Your PIP:</string>
+	<string name="opponent_pip">Opponnent\'s PIP:</string>
+	<string name="time_format">1:</string>
+	<string name="turn_number">Turn Number:</string>
+	<string name="game_logo_content_description">The Logo Of The Game</string>
+	<string name="login_button">Login</string>
+	<string name="register_button">Register</string>
+	<string name="reset_password">Forgot Password?</string>
+	<string name="change_to_register">Change To Register</string>
+	<string name="change_to_login">Change To Login</string>
+	<string name="email_field">Email:</string>
+	<string name="name_field">Name:</string>
+	<string name="password_field">Password:</string>
+	<string name="switch_enter_state_button">The Image For Changin The Enter State</string>
+	<string name="invalid_fields">Invalid Fields</string>
+	<string name="entering_app">Entering App</string>
+	<string name="reset_password_message">Please Enter Your Email To Reset Your Password:</string>
+	<string name="send_email">Send Email</string>
+	<string name="email_sent">Rest Password Email Has Been Sent</string>
+	<string name="join_games_title">Available Games:</string>
+	<string name="create_game_button">Create Game</string>
+	<string name="game_history_button">Game History</string>
+	<string name="game_rules_option">Game Rules</string>
+	<string name="speech_animation_description">Speech Animation</string>
+	<string name="game_rules">Choose Explanation</string>
+	<string name="back_button">\u2794</string>
+	<string name="getting_information">Getting Information</string>
+	<string name="progress_dialog_title">Waiting For Player</string>
+	<string name="waiting_for_opponent">Waiting For Opponent</string>
+	<string name="empty_email">Email cannot be empty</string>
+	<string name="game_history_title">Game History</string>
+	<string name="dot">.</string>
+	<string name="vs">\t vs\t </string>
+	<string name="line_down">\n</string>
+	<string name="winning_text">You Won!</string>
+	<string name="losing_text">You Lost!</string>
+  <string name="replay">Replay</string>
+  <string name="opponent_left">Opponent Left ¯\\_(ツ)_/¯</string>
+  <string name="time_ran_out">Time Ran Out 🕑</string>
+  <string name="replay_accepted">Accepted Replay!</string>
+  <string name="user_wins_display">You\t</string>
+  <string name="colon">\t:\t</string>
+	<string name="opponent_wins_display">\t Opponent</string>
+	<string name="winning_image">Trophy image for winning</string>
+	<string name="losing_image">Clown image for losing</string>
+  <string name="double_score_enabled">Doubles</string>
+	<string name="return_button">Return</string>
+  <string name="doubling_toggle">Doubling</string>
+	<string name="starting_player">. starting player is: \t</string>
+	<string name="speaking_character">A character that responds to the game</string>
+	<string name="games_activity_title">Join A Game!</string>
+	<string name="double_dice">A double?! lucky...</string>
+	<string name="loading">Loading</string>
+	<string name="rules_title">Backgammon Rules</string>
+	<string name="explanation_image">Image to visualize the rules of the game</string>
+  <string name="white">⬛</string>
+  <string name="black">⬜</string>
+  <string name="surrender_dialog_title">You want to chicken out??? 🐔🐔🐔</string>
+  <string name="missed_notification">You are late to the party... Be faster next time!</string>
+	<string name="disconnected">You have been disconnected from your game</string>
+  <string name="opponent_doubling">Opponent wants to double...</string>
+  <string name="accept">Accept</string>
+  <string name="surrender">Surrender</string>
+  <string name="beaver">Beaver</string>
+  <string name="mars_toast">Mars! 🌕</string>
+	<string name="muted">Muted</string>
+  <string name="unmuted">Unmuted</string>
+  <string name="yes_option">I am out</string>
+  <string name="double_button">Double\n Score</string>
+  <string name="no_option">I will not surrender</string>
+	<string name="equipment_explanation">
+	The game is played by two players each,
+	with fifteen checkers of his own color.
+	The board consists of 24 long triangles called stations.
+	The triangles alternate in color and are divided into four quadrants of six triangles each.
+	The four quadrants are the player’s home board and outer board, and the opponent’s home board
+	and outer board. The home boards and outer boards are separated by a divider down the middle
+	referred to as the bar. The objective of the game is to move all of one’s own checkers to 
+	the home board and then remove the pieces from the board entirely. The players 
+	move their checkers in opposing direction following a horseshoe.
+	</string>
+	<string name="moving_explanation"></string>
+	<string name="no_moves">No Possible Moves</string>
+	<string name="opponent_dice">Opponent got\t</string>
+	<string name="opponent_no_moves">\tand didn\'t have any possible moves</string>
+	<string-array name="normal_moves">
+		<item>Great Move, Way To Go!</item>
+		<item>A brick could play better than this</item>
+		<item>Not what I would do but fine</item>
+		<item>I suggest you quit now</item>
+		<item>Are you kidding me?!</item>
+	</string-array>
+	<string-array name="captured">
+		<item>You bully!</item>
+		<item>Great job, now you can cry</item>
+		<item>Well... back to your base</item>
+		<item>Play better you suck!</item>
+		<item>You get him next time</item>
+	</string-array>
+	<string-array name="turn_start">
+		<item>Play. Now.</item>
+		<item>Your turn amigo</item>
+		<item>Ehh what? Ah right it is your turn</item>
+		<item>Get it over with</item>
+	</string-array>
+  <string name="notification_title">New Backgammon games</string>
+  <string name="notification_text">There are new backgammon games for you to join!</string>
+</resources>

@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+  <item 
+      android:id="@+id/mnuEquipment"
+      android:title="@string/equipment_option"/>
+  <item 
+      android:id="@+id/mnuMoving"
+      android:title="@string/moving_option"/>
+  <item 
+      android:id="@+id/mnuDitting"
+      android:text="@string/hitting_option"/>
+  <item 
+      android:id="@+id/mnuDearingOff"
+      android:text="@string/bearing_off_option"/>
+  <item   
+      android:id="@+id/mnuDoubling"
+      android:text="@string/doubling_option"/>
+</menu>
